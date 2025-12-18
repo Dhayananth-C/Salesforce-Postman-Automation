@@ -1,0 +1,1679 @@
+{
+	"info": {
+		"_postman_id": "8073120e-2d75-4cc5-8333-f6ff13041bcd",
+		"name": "Permission set",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "28670127"
+	},
+	"item": [
+		{
+			"name": "Creating a Permission set",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"Label\": \"Demo Permission sets\",\r\n    \"Name\": \"Demo_Permissions\",\r\n    \"Description\": \"Created via Postman\",\r\n    \"HasActivationRequired\": false\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v60.0/sobjects/permissionSet/",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v60.0",
+						"sobjects",
+						"permissionSet",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "To Get Permission set data",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v59.0/tooling/query/?q=SELECT Id, Name,Description FROM PermissionSet WHERE Name='Demo_Permission'",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v59.0",
+						"tooling",
+						"query",
+						""
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "SELECT Id, Name,Description FROM PermissionSet WHERE Name='Demo_Permission'"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Assign User",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"AssigneeId\": \"005WU000007hQHlYAM\",\r\n    \"PermissionSetId\": \"0PSWU00000NNmMr4AL\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v60.0/sobjects/PermissionSetAssignment/",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v60.0",
+						"sobjects",
+						"PermissionSetAssignment",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "To Get User Id",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v59.0/tooling/query/?q=SELECT Id, Name FROM User ",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v59.0",
+						"tooling",
+						"query",
+						""
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "SELECT Id, Name FROM User "
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Obj Level access for permission set",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n    \"SobjectType\": \"Contact\",\r\n    \"PermissionsCreate\": true,\r\n    \"PermissionsRead\": true,\r\n    \"PermissionsEdit\": true,\r\n    \"PermissionsDelete\": true,\r\n    \"PermissionsViewAllRecords\": true,\r\n    \"PermissionsModifyAllRecords\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com//services/data/v60.0/sobjects/ObjectPermissions",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"",
+						"services",
+						"data",
+						"v60.0",
+						"sobjects",
+						"ObjectPermissions"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "For Multiple Level Object Level Permission - Creating",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"allOrNone\": false,\r\n    \"records\": [\r\n        {\r\n            \"attributes\": {\r\n                \"type\": \"ObjectPermissions\"\r\n            },\r\n            \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n            \"SobjectType\": \"Account\",\r\n            \"PermissionsCreate\": true,\r\n            \"PermissionsRead\": true,\r\n            \"PermissionsEdit\": true,\r\n            \"PermissionsDelete\": true,\r\n            \"PermissionsViewAllRecords\": false,\r\n            \"PermissionsModifyAllRecords\": false\r\n        },\r\n        {\r\n            \"attributes\": {\r\n                \"type\": \"ObjectPermissions\"\r\n            },\r\n            \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n            \"SobjectType\": \"Contact\",\r\n            \"PermissionsCreate\": true,\r\n            \"PermissionsRead\": true,\r\n            \"PermissionsEdit\": false,\r\n            \"PermissionsDelete\": true,\r\n            \"PermissionsViewAllRecords\": false,\r\n            \"PermissionsModifyAllRecords\": false\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v60.0/composite/sobjects",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v60.0",
+						"composite",
+						"sobjects"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "For Multiple or single Level Object Level Permission - Update",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"allOrNone\": false,\r\n    \"records\": [\r\n        {\r\n            \"attributes\": {\r\n                \"type\": \"ObjectPermissions\"\r\n            },\r\n            \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n            \"Id\": \"110WU0000JfNTw1YQG\",\r\n            \"SobjectType\": \"Account\",\r\n            \"PermissionsCreate\": true,\r\n            \"PermissionsRead\": true,\r\n            \"PermissionsEdit\": true,\r\n            \"PermissionsDelete\": true,\r\n            \"PermissionsViewAllRecords\": false,\r\n            \"PermissionsModifyAllRecords\": false\r\n        },\r\n        {\r\n            \"attributes\": {\r\n                \"type\": \"ObjectPermissions\"\r\n            },\r\n            \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n            \"SobjectType\": \"Contact\",\r\n            \"Id\": \"110WU0000JX0QIjYQN\",\r\n            \"PermissionsCreate\": true,\r\n            \"PermissionsRead\": true,\r\n            \"PermissionsEdit\": false,\r\n            \"PermissionsDelete\": true,\r\n            \"PermissionsViewAllRecords\": false,\r\n            \"PermissionsModifyAllRecords\": false\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v60.0/composite/sobjects",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v60.0",
+						"composite",
+						"sobjects"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "To get Object Level Permission",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v60.0/query?q= SELECT Id, ParentId, SObjectType,PermissionsRead, PermissionsCreate,PermissionsEdit, PermissionsDelete,PermissionsViewAllRecords,PermissionsModifyAllRecords FROM ObjectPermissions WHERE ParentId = '0PSWU00000NNmMr4AL'",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v60.0",
+						"query"
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": " SELECT Id, ParentId, SObjectType,PermissionsRead, PermissionsCreate,PermissionsEdit, PermissionsDelete,PermissionsViewAllRecords,PermissionsModifyAllRecords FROM ObjectPermissions WHERE ParentId = '0PSWU00000NNmMr4AL'"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "To get Object Level Permission Copy",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com//services/data/v60.0/sobjects/ObjectPermissions/110WU0000JWvOe9YQF",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"",
+						"services",
+						"data",
+						"v60.0",
+						"sobjects",
+						"ObjectPermissions",
+						"110WU0000JWvOe9YQF"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Field Level Permission set",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n    \"SobjectType\": \"Account\",\r\n    \"Field\": \"Account.Name\",\r\n    \"PermissionsRead\": true,\r\n    \"PermissionsEdit\": true\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v60.0/sobjects/FieldPermissions/",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v60.0",
+						"sobjects",
+						"FieldPermissions",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "For Multiple Level Field Level Permission - Create",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"allOrNone\": false,\r\n    \"records\": [\r\n        {\r\n            \"attributes\": {\r\n                \"type\": \"FieldPermissions\"\r\n            },\r\n            \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n            \"SobjectType\": \"Account\",\r\n            \"Field\": \"Account.Phone\",\r\n            \"PermissionsRead\": true,\r\n            \"PermissionsEdit\": false\r\n        },\r\n        {\r\n            \"attributes\": {\r\n                \"type\": \"FieldPermissions\"\r\n            },\r\n            \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n            \"SobjectType\": \"Account\",\r\n            \"Field\": \"Account.Industry\",\r\n            \"PermissionsRead\": true,\r\n            \"PermissionsEdit\": true\r\n        },\r\n        {\r\n            \"attributes\": {\r\n                \"type\": \"FieldPermissions\"\r\n            },\r\n            \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n            \"SobjectType\": \"Account\",\r\n            \"Field\": \"Account.active__c\",\r\n            \"PermissionsRead\": true,\r\n            \"PermissionsEdit\": true\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v60.0/composite/sobjects",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v60.0",
+						"composite",
+						"sobjects"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "For Multiple or single  Level Field Level Permission - Update",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"allOrNone\": false,\r\n    \"records\": [\r\n        {\r\n            \"attributes\": {\r\n                \"type\": \"FieldPermissions\"\r\n            },\r\n            \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n            \"Id\": \"01kWU0000jui4i9YAA\",\r\n            \"SobjectType\": \"Account\",\r\n            \"Field\": \"Account.Industry\",\r\n            \"PermissionsRead\": true,\r\n            \"PermissionsEdit\": false\r\n        },\r\n        {\r\n            \"attributes\": {\r\n                \"type\": \"FieldPermissions\"\r\n            },\r\n            \"ParentId\": \"0PSWU00000NNmMr4AL\",\r\n            \"Id\": \"01kWU0000jcRcttYAC\",\r\n            \"SobjectType\": \"Account\",\r\n            \"Field\": \"Account.active__c\",\r\n            \"PermissionsRead\": true,\r\n            \"PermissionsEdit\": true\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v60.0/composite/sobjects",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v60.0",
+						"composite",
+						"sobjects"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "To get Field Level Permission",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v60.0/query?q=SELECT Id,ParentId,SobjectType,Field,PermissionsRead,PermissionsEdit FROM FieldPermissions WHERE ParentId='0PSWU00000NNmMr4AL' AND SobjectType='Account'\n",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v60.0",
+						"query"
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "SELECT Id,ParentId,SobjectType,Field,PermissionsRead,PermissionsEdit FROM FieldPermissions WHERE ParentId='0PSWU00000NNmMr4AL' AND SobjectType='Account'\n"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "To Delete Field Level Permission",
+			"request": {
+				"auth": {
+					"type": "oauth2",
+					"oauth2": [
+						{
+							"key": "accessTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "authUrl",
+							"value": "https://login.salesforce.com/services/oauth2/authorize",
+							"type": "string"
+						},
+						{
+							"key": "scope",
+							"value": "full",
+							"type": "string"
+						},
+						{
+							"key": "clientSecret",
+							"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+							"type": "string"
+						},
+						{
+							"key": "clientId",
+							"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+							"type": "string"
+						},
+						{
+							"key": "redirect_uri",
+							"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+							"type": "string"
+						},
+						{
+							"key": "addTokenTo",
+							"value": "header",
+							"type": "string"
+						},
+						{
+							"key": "refreshTokenUrl",
+							"value": "https://login.salesforce.com/services/oauth2/token",
+							"type": "string"
+						},
+						{
+							"key": "client_authentication",
+							"value": "body",
+							"type": "string"
+						},
+						{
+							"key": "useBrowser",
+							"value": false,
+							"type": "boolean"
+						},
+						{
+							"key": "grant_type",
+							"value": "authorization_code",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "Solution@123",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "dhaya@qradmin.com",
+							"type": "string"
+						},
+						{
+							"key": "tokenName",
+							"value": "AccessToken",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com//services/data/v60.0/sobjects/FieldPermissions/01kWU0000juhkwLYAQ",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"",
+						"services",
+						"data",
+						"v60.0",
+						"sobjects",
+						"FieldPermissions",
+						"01kWU0000juhkwLYAQ"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "oauth2",
+		"oauth2": [
+			{
+				"key": "redirect_uri",
+				"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+				"type": "string"
+			},
+			{
+				"key": "refreshRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "tokenRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "authRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "tokenName",
+				"value": "AccessToken",
+				"type": "string"
+			},
+			{
+				"key": "challengeAlgorithm",
+				"value": "S256",
+				"type": "string"
+			},
+			{
+				"key": "username",
+				"value": "dhaya@qradmin.com",
+				"type": "string"
+			},
+			{
+				"key": "scope",
+				"value": "full",
+				"type": "string"
+			},
+			{
+				"key": "password",
+				"value": "Solution@123",
+				"type": "string"
+			},
+			{
+				"key": "grant_type",
+				"value": "authorization_code",
+				"type": "string"
+			},
+			{
+				"key": "clientSecret",
+				"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+				"type": "string"
+			},
+			{
+				"key": "clientId",
+				"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+				"type": "string"
+			},
+			{
+				"key": "authUrl",
+				"value": "https://login.salesforce.com/services/oauth2/authorize",
+				"type": "string"
+			},
+			{
+				"key": "addTokenTo",
+				"value": "header",
+				"type": "string"
+			},
+			{
+				"key": "client_authentication",
+				"value": "body",
+				"type": "string"
+			},
+			{
+				"key": "accessTokenUrl",
+				"value": "https://login.salesforce.com/services/oauth2/token",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}

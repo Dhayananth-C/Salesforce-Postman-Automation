@@ -1,0 +1,389 @@
+{
+	"info": {
+		"_postman_id": "7bd065b8-68d8-4207-8911-2ec1f7abe338",
+		"name": "Permission set Group",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "28670127"
+	},
+	"item": [
+		{
+			"name": "Creating Permission set group",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"DeveloperName\": \"Custom_Test_Permission\",\r\n    \"MasterLabel\": \"Custom Test Permission\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v59.0/tooling/sobjects/PermissionSetGroup",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v59.0",
+						"tooling",
+						"sobjects",
+						"PermissionSetGroup"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Assign User",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"PermissionSetGroupId\": \"0PGWU000002Shbx4AC\",\r\n    \"AssigneeId\": \"005WU000007iKNBYA2\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v59.0/tooling/sobjects/PermissionSetAssignment",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v59.0",
+						"tooling",
+						"sobjects",
+						"PermissionSetAssignment"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Assign the Permission set",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"PermissionSetGroupId\": \"0PGWU000002Shbx4AC\",\r\n    \"AssigneeId\": \"005WU000007hQHlYAM\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v59.0/tooling/sobjects/PermissionSetAssignment",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v59.0",
+						"tooling",
+						"sobjects",
+						"PermissionSetAssignment"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get PermissionSetgroup Assignee",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"DeveloperName\": \"Custom_PSG\",\r\n  \"MasterLabel\": \"Custom Permission Set Group\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v59.0/query/?q=SELECT+Id,PermissionSetGroupId,AssigneeId+FROM+PermissionSetAssignment+WHERE+PermissionSetGroupId='0PGWU000002Shbx4AC'",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v59.0",
+						"query",
+						""
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "SELECT+Id,PermissionSetGroupId,AssigneeId+FROM+PermissionSetAssignment+WHERE+PermissionSetGroupId='0PGWU000002Shbx4AC'"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Removing user from permission set group",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v59.0/sobjects/PermissionSetAssignment/0PaWU00000Ul3sS0AR",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v59.0",
+						"sobjects",
+						"PermissionSetAssignment",
+						"0PaWU00000Ul3sS0AR"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get PermissionSetId from permissionsetGroup",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"DeveloperName\": \"Custom_PSG\",\r\n  \"MasterLabel\": \"Custom Permission Set Group\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v59.0/tooling/query/?q=SELECT+Id,PermissionSetGroupId,PermissionSetId+FROM+PermissionSetGroupComponent+WHERE+PermissionSetGroupId='0PGWU000002Shbx4AC'",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v59.0",
+						"tooling",
+						"query",
+						""
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "SELECT+Id,PermissionSetGroupId,PermissionSetId+FROM+PermissionSetGroupComponent+WHERE+PermissionSetGroupId='0PGWU000002Shbx4AC'"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Removing Permission set from permission set group",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://qradmincom-dev-ed.develop.my.salesforce.com/services/data/v59.0/tooling/sobjects/PermissionSetGroupComponent/0PMWU000000pCf34AE",
+					"protocol": "https",
+					"host": [
+						"qradmincom-dev-ed",
+						"develop",
+						"my",
+						"salesforce",
+						"com"
+					],
+					"path": [
+						"services",
+						"data",
+						"v59.0",
+						"tooling",
+						"sobjects",
+						"PermissionSetGroupComponent",
+						"0PMWU000000pCf34AE"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "oauth2",
+		"oauth2": [
+			{
+				"key": "redirect_uri",
+				"value": "https://qradmincom-dev-ed.develop.lightning.force.com/",
+				"type": "string"
+			},
+			{
+				"key": "refreshRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "tokenRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "authRequestParams",
+				"value": [],
+				"type": "any"
+			},
+			{
+				"key": "tokenName",
+				"value": "AccessToken",
+				"type": "string"
+			},
+			{
+				"key": "challengeAlgorithm",
+				"value": "S256",
+				"type": "string"
+			},
+			{
+				"key": "username",
+				"value": "dhaya@qradmin.com",
+				"type": "string"
+			},
+			{
+				"key": "scope",
+				"value": "full",
+				"type": "string"
+			},
+			{
+				"key": "password",
+				"value": "Solution@123",
+				"type": "string"
+			},
+			{
+				"key": "grant_type",
+				"value": "authorization_code",
+				"type": "string"
+			},
+			{
+				"key": "clientSecret",
+				"value": "6C1BF7944E2AE9BE49EE550FC8B5F39D1B0C78F456B55B6BB5AB961C51B85CA3",
+				"type": "string"
+			},
+			{
+				"key": "clientId",
+				"value": "3MVG9PwZx9R6_Urcm3qR4g1wPKV52EMWDH3Rft7AuoIwyJKlT_k26_MyIcge3sfwdcbjyjHMFe7fOQLq3jzpl",
+				"type": "string"
+			},
+			{
+				"key": "authUrl",
+				"value": "https://login.salesforce.com/services/oauth2/authorize",
+				"type": "string"
+			},
+			{
+				"key": "addTokenTo",
+				"value": "header",
+				"type": "string"
+			},
+			{
+				"key": "client_authentication",
+				"value": "body",
+				"type": "string"
+			},
+			{
+				"key": "accessTokenUrl",
+				"value": "https://login.salesforce.com/services/oauth2/token",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	]
+}
